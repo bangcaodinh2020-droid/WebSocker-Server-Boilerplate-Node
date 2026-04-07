@@ -1,0 +1,25 @@
+{
+  "name": "day4",
+  "version": "1.0.0",
+  "description": "My first server",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "start": "node ./ShootingGameServer.js",
+    "test": "nothing"
+  },
+  "repository": {
+    "type": "git",
+    "url": "nothing"
+  },
+  "keywords": [
+    "nodejs",
+    "expressjs"
+  ],
+  "author": "BangCao",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "ws": "^8.18.3"
+  }
+}
